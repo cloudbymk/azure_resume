@@ -1,0 +1,6 @@
+# Claude Code / Claude conversations and local config - keep out of the public repo
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+*.claude-transcript*
+*.claude-session*
